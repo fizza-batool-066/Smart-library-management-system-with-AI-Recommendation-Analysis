@@ -1,0 +1,58 @@
+{"sessionId":"c39b82","location":"seed.js:seed","message":"Seed started","data":{"useMemory":true,"hasMongoUri":true},"hypothesisId":"D","timestamp":1778953402112,"runId":"post-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"Starting in-memory MongoDB","data":{},"hypothesisId":"A","timestamp":1778953402247,"runId":"post-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"Resolving MongoDB URI","data":{"useMemory":true,"envUriPreview":"mongodb://127.0.0.1:27017/smart_library","targetsLocalhost":true,"hasEnvUri":true},"hypothesisId":"B","timestamp":1778953402245,"runId":"post-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"In-memory MongoDB ready","data":{"uriHost":"memory"},"hypothesisId":"A","timestamp":1778953404779,"runId":"post-fix"}
+{"sessionId":"c39b82","location":"seed.js:seed","message":"Connected to MongoDB","data":{"useMemory":true},"hypothesisId":"A","timestamp":1778953404900,"runId":"post-fix"}
+{"sessionId":"c39b82","location":"seed.js:seed","message":"Seed started","data":{"useMemory":true,"hasMongoUri":true},"hypothesisId":"D","timestamp":1778953521157,"runId":"post-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"Starting in-memory MongoDB","data":{},"hypothesisId":"A","timestamp":1778953521184,"runId":"post-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"Resolving MongoDB URI","data":{"useMemory":true,"envUriPreview":"mongodb://127.0.0.1:27017/smart_library","targetsLocalhost":true,"hasEnvUri":true},"hypothesisId":"B","timestamp":1778953521183,"runId":"post-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"In-memory MongoDB ready","data":{"uriHost":"memory"},"hypothesisId":"A","timestamp":1778953521660,"runId":"post-fix"}
+{"sessionId":"c39b82","location":"seed.js:seed","message":"Connected to MongoDB","data":{"useMemory":true},"hypothesisId":"A","timestamp":1778953521700,"runId":"post-fix"}
+{"sessionId":"c39b82","location":"seed.js:seed","message":"Seed started","data":{"useMemory":true,"hasMongoUri":true},"hypothesisId":"D","timestamp":1778953593804,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"Resolving MongoDB URI","data":{"useMemory":true,"envUriPreview":"mongodb://127.0.0.1:27017/smart_library","targetsLocalhost":true,"hasEnvUri":true},"hypothesisId":"B","timestamp":1778953593832,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"Starting in-memory MongoDB","data":{},"hypothesisId":"A","timestamp":1778953593833,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"In-memory MongoDB ready","data":{"uriHost":"memory"},"hypothesisId":"A","timestamp":1778953594834,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"seed.js:seed","message":"Connected to MongoDB","data":{"useMemory":true},"hypothesisId":"A","timestamp":1778953594859,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"Resolving MongoDB URI","data":{"useMemory":true,"envUriPreview":"mongodb://127.0.0.1:27017/smart_library","targetsLocalhost":true,"hasEnvUri":true},"hypothesisId":"B","timestamp":1778953603900,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"Starting in-memory MongoDB","data":{},"hypothesisId":"A","timestamp":1778953603908,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"In-memory MongoDB ready","data":{"uriHost":"memory"},"hypothesisId":"A","timestamp":1778953604317,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"db.js:connectDB","message":"Attempting mongoose.connect","data":{"useMemory":true},"hypothesisId":"A","timestamp":1778953604318,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"db.js:connectDB","message":"Connected successfully","data":{"host":"127.0.0.1","name":"test"},"hypothesisId":"A","timestamp":1778953604344,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"db.js:connectDB","message":"Auto-seed completed","data":{"bookCount":20},"hypothesisId":"A","timestamp":1778953605527,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"Resolving MongoDB URI","data":{"useMemory":true,"envUriPreview":"mongodb://127.0.0.1:27017/smart_library","targetsLocalhost":true,"hasEnvUri":true},"hypothesisId":"B","timestamp":1778954150100,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"Starting in-memory MongoDB","data":{},"hypothesisId":"A","timestamp":1778954150117,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"In-memory MongoDB ready","data":{"uriHost":"memory"},"hypothesisId":"A","timestamp":1778954150890,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"db.js:connectDB","message":"Attempting mongoose.connect","data":{"useMemory":true},"hypothesisId":"A","timestamp":1778954150893,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"db.js:connectDB","message":"Connected successfully","data":{"host":"127.0.0.1","name":"test"},"hypothesisId":"A","timestamp":1778954150938,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"db.js:connectDB","message":"Auto-seed completed","data":{"bookCount":20},"hypothesisId":"A","timestamp":1778954152605,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"Resolving MongoDB URI","data":{"useMemory":true,"envUriPreview":"mongodb://127.0.0.1:27017/smart_library","targetsLocalhost":true,"hasEnvUri":true},"hypothesisId":"B","timestamp":1778954158184,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"Starting in-memory MongoDB","data":{},"hypothesisId":"A","timestamp":1778954158195,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"In-memory MongoDB ready","data":{"uriHost":"memory"},"hypothesisId":"A","timestamp":1778954158855,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"db.js:connectDB","message":"Attempting mongoose.connect","data":{"useMemory":true},"hypothesisId":"A","timestamp":1778954158858,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"db.js:connectDB","message":"Connected successfully","data":{"host":"127.0.0.1","name":"test"},"hypothesisId":"A","timestamp":1778954158900,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"Resolving MongoDB URI","data":{"useMemory":true,"envUriPreview":"mongodb://127.0.0.1:27017/smart_library","targetsLocalhost":true,"hasEnvUri":true},"hypothesisId":"B","timestamp":1778954161482,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"Starting in-memory MongoDB","data":{},"hypothesisId":"A","timestamp":1778954161492,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"In-memory MongoDB ready","data":{"uriHost":"memory"},"hypothesisId":"A","timestamp":1778954162022,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"db.js:connectDB","message":"Attempting mongoose.connect","data":{"useMemory":true},"hypothesisId":"A","timestamp":1778954162024,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"db.js:connectDB","message":"Connected successfully","data":{"host":"127.0.0.1","name":"test"},"hypothesisId":"A","timestamp":1778954162056,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"Resolving MongoDB URI","data":{"useMemory":true,"envUriPreview":"mongodb://127.0.0.1:27017/smart_library","targetsLocalhost":true,"hasEnvUri":true},"hypothesisId":"B","timestamp":1778954164590,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"Starting in-memory MongoDB","data":{},"hypothesisId":"A","timestamp":1778954164598,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"In-memory MongoDB ready","data":{"uriHost":"memory"},"hypothesisId":"A","timestamp":1778954165134,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"db.js:connectDB","message":"Attempting mongoose.connect","data":{"useMemory":true},"hypothesisId":"A","timestamp":1778954165136,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"db.js:connectDB","message":"Connected successfully","data":{"host":"127.0.0.1","name":"test"},"hypothesisId":"A","timestamp":1778954165176,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"db.js:connectDB","message":"Auto-seed completed","data":{"bookCount":20},"hypothesisId":"A","timestamp":1778954166580,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"Resolving MongoDB URI","data":{"useMemory":true,"envUriPreview":"mongodb://127.0.0.1:27017/smart_library","targetsLocalhost":true,"hasEnvUri":true},"hypothesisId":"B","timestamp":1778954174030,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"Starting in-memory MongoDB","data":{},"hypothesisId":"A","timestamp":1778954174040,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"In-memory MongoDB ready","data":{"uriHost":"memory"},"hypothesisId":"A","timestamp":1778954174562,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"db.js:connectDB","message":"Attempting mongoose.connect","data":{"useMemory":true},"hypothesisId":"A","timestamp":1778954174563,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"db.js:connectDB","message":"Connected successfully","data":{"host":"127.0.0.1","name":"test"},"hypothesisId":"A","timestamp":1778954174594,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"db.js:connectDB","message":"Auto-seed completed","data":{"bookCount":20},"hypothesisId":"A","timestamp":1778954175961,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"Resolving MongoDB URI","data":{"useMemory":true,"envUriPreview":"mongodb://127.0.0.1:27017/smart_library","targetsLocalhost":true,"hasEnvUri":true},"hypothesisId":"B","timestamp":1778954184607,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"Starting in-memory MongoDB","data":{},"hypothesisId":"A","timestamp":1778954184614,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"In-memory MongoDB ready","data":{"uriHost":"memory"},"hypothesisId":"A","timestamp":1778954185072,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"db.js:connectDB","message":"Attempting mongoose.connect","data":{"useMemory":true},"hypothesisId":"A","timestamp":1778954185073,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"db.js:connectDB","message":"Connected successfully","data":{"host":"127.0.0.1","name":"test"},"hypothesisId":"A","timestamp":1778954185103,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"db.js:connectDB","message":"Auto-seed completed","data":{"bookCount":6},"hypothesisId":"A","timestamp":1778954185893,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"Resolving MongoDB URI","data":{"useMemory":true,"envUriPreview":"mongodb://127.0.0.1:27017/smart_library","targetsLocalhost":true,"hasEnvUri":true},"hypothesisId":"B","timestamp":1778954291341,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"Starting in-memory MongoDB","data":{},"hypothesisId":"A","timestamp":1778954291353,"runId":"pre-fix"}
+{"sessionId":"c39b82","location":"mongoUri.js:resolveMongoUri","message":"In-memory MongoDB ready","data":{"uriHost":"memory"},"hypothesisId":"A","timestamp":1778954291787,"runId":"pre-fix"}
